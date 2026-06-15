@@ -1,0 +1,13 @@
+{
+    "name": "djs_example",
+    "version": "1.0.0",
+    "scripts": {
+        "compile": "node build.js"
+    },
+    "dependencies": {
+        "diagram-js": "=15.17.0"
+    },
+    "devDependencies": {
+        "esbuild": "=0.25.12"
+    }
+}

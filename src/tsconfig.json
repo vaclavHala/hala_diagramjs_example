@@ -1,0 +1,26 @@
+{
+    "compilerOptions": {
+        
+        "target": "es2023",
+        "useDefineForClassFields": false, 
+        "experimentalDecorators": true,
+
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
+        "skipLibCheck": true,
+        "noEmitOnError": true,
+        "importHelpers": false,
+
+        "strict": true,
+        "noImplicitReturns": true,
+        "noImplicitAny": true,
+        "noImplicitThis": true,
+        "noImplicitOverride": true,
+        "forceConsistentCasingInFileNames": true,
+
+        "module": "es2020",
+        "moduleResolution": "Bundler",
+
+        "rootDir": ".",
+    }
+}
